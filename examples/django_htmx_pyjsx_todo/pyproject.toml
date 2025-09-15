@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "todo-app"
+version = "0.1.0"
+description = "A simple todo webapp with Django, HTMX, and PyJSX"
+authors = ["Your Name <you@example.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.12"
+django = "^5.0"
+python_jsx = {git = "https://github.com/tomasr8/pyjsx.git", python = ">=3.12,<=3.14"}
+django-htmx = "^1.17.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
